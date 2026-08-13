@@ -1,0 +1,10 @@
+## Interface: 120000, 120001, 120005, 120100
+## Title: KLAddon
+## Author: KveruLars
+## Category: Kverulars Addons
+## SavedVariables: KLAddonDB
+
+
+KLAddon.lua
+
+Modules/SpeedStatAnnouncer.lua
